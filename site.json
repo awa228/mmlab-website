@@ -1,0 +1,217 @@
+{
+  "contactEmail": "awa334@icloud.com",
+  "apps": [
+    {
+      "id": "ato-nanhai",
+      "name": "あと何杯？",
+      "nameEn": "あと何杯？",
+      "description": "飲んだお酒や食事を記録して、摂取カロリーを確認できるアプリ。",
+      "descriptionEn": "Record drinks and meals and keep track of calories.",
+      "icon": "assets/icons/ato-nanhai.jpg",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%81%82%E3%81%A8%E4%BD%95%E6%9D%AF%EF%BC%9F/id6816921092",
+      "privacy": [],
+      "privacyConfirmed": false,
+      "effectiveDate": "",
+      "updatedDate": "",
+      "privacyUrl": "https://awa228.github.io/atonanhai-privacy.html"
+    },
+    {
+      "id": "gachat",
+      "name": "ガChat",
+      "nameEn": "ガChat",
+      "description": "相手も話題もランダム。偶然の出会いから会話を楽しむチャットアプリ。",
+      "descriptionEn": "Meet someone at random and start a conversation with a randomly chosen topic.",
+      "icon": "assets/icons/gachat.jpg",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%82%ACChat/id6811560144",
+      "privacy": [],
+      "privacyConfirmed": false,
+      "effectiveDate": "",
+      "updatedDate": "",
+      "privacyUrl": "https://awa228.github.io/privacy.html"
+    },
+    {
+      "id": "one-second-calories",
+      "name": "1秒カロリー管理",
+      "nameEn": "1秒カロリー管理",
+      "description": "毎日の食事やカロリーを手軽に記録し、カレンダーやグラフで振り返るアプリ。",
+      "descriptionEn": "Quickly record meals and calories, then review them in a calendar or chart.",
+      "icon": "assets/icons/one-second-calories.jpg",
+      "storeUrl": "https://apps.apple.com/jp/app/1%E7%A7%92%E3%82%AB%E3%83%AD%E3%83%AA%E3%83%BC%E7%AE%A1%E7%90%86/id6775725854",
+      "privacy": [],
+      "privacyConfirmed": false,
+      "effectiveDate": "",
+      "updatedDate": "",
+      "policyHtmlJa": "<h1>1秒カロリー管理</h1><p class=\"eyebrow\">Privacy Policy</p><aside class=\"notice\">プライバシーポリシーは準備中です。現在の本文を確認できていないため、このページには掲載していません。</aside><p>詳細はmmLABまでお問い合わせください。</p><a class=\"button\" href=\"@ROOT@contact/index.html?app=one-second-calories\">お問い合わせ</a>",
+      "policyHtmlEn": "<h1>1秒カロリー管理</h1><p class=\"eyebrow\">Privacy Policy</p><aside class=\"notice\">The privacy policy is being prepared. Its current text has not been verified and is not reproduced here.</aside><p>Please contact mmLAB for details.</p><a class=\"button\" href=\"@ROOT@en/contact.html?app=one-second-calories\">Contact</a>"
+    },
+    {
+      "id": "one-second-todo",
+      "name": "1秒Todo",
+      "nameEn": "1秒Todo",
+      "description": "思いついたらすぐに追加。毎日のやることをシンプルに管理するTodoアプリ。",
+      "descriptionEn": "Add tasks as soon as they come to mind and organize everyday to-dos.",
+      "icon": "assets/icons/one-second-todo.jpg",
+      "storeUrl": "https://apps.apple.com/jp/app/1%E7%A7%92todo/id6773735919",
+      "privacy": [],
+      "privacyConfirmed": false,
+      "effectiveDate": "",
+      "updatedDate": "",
+      "policyHtmlJa": "<h1>1秒Todo</h1><p class=\"eyebrow\">Privacy Policy</p><aside class=\"notice\">プライバシーポリシーは準備中です。現在の本文を確認できていないため、このページには掲載していません。</aside><p>詳細はmmLABまでお問い合わせください。</p><a class=\"button\" href=\"@ROOT@contact/index.html?app=one-second-todo\">お問い合わせ</a>",
+      "policyHtmlEn": "<h1>1秒Todo</h1><p class=\"eyebrow\">Privacy Policy</p><aside class=\"notice\">The privacy policy is being prepared. Its current text has not been verified and is not reproduced here.</aside><p>Please contact mmLAB for details.</p><a class=\"button\" href=\"@ROOT@en/contact.html?app=one-second-todo\">Contact</a>"
+    },
+    {
+      "id": "one-second-weight",
+      "name": "1秒体重管理",
+      "nameEn": "1秒体重管理",
+      "description": "体重をすばやく記録し、カレンダーやグラフで日々の変化を確認するアプリ。",
+      "descriptionEn": "Quickly log your weight and review changes in a calendar or chart.",
+      "icon": "assets/icons/one-second-weight.jpg",
+      "storeUrl": "https://apps.apple.com/jp/app/1%E7%A7%92%E4%BD%93%E9%87%8D%E7%AE%A1%E7%90%86/id6770886352",
+      "privacy": [],
+      "privacyConfirmed": false,
+      "effectiveDate": "",
+      "updatedDate": "",
+      "policyHtmlJa": "<h1>1秒体重管理</h1><p class=\"eyebrow\">Privacy Policy</p><aside class=\"notice\">プライバシーポリシーは準備中です。現在の本文を確認できていないため、このページには掲載していません。</aside><p>詳細はmmLABまでお問い合わせください。</p><a class=\"button\" href=\"@ROOT@contact/index.html?app=one-second-weight\">お問い合わせ</a>",
+      "policyHtmlEn": "<h1>1秒体重管理</h1><p class=\"eyebrow\">Privacy Policy</p><aside class=\"notice\">The privacy policy is being prepared. Its current text has not been verified and is not reproduced here.</aside><p>Please contact mmLAB for details.</p><a class=\"button\" href=\"@ROOT@en/contact.html?app=one-second-weight\">Contact</a>"
+    },
+    {
+      "id": "hungry-dino",
+      "name": "パクパクザウルス",
+      "nameEn": "Pakupaku Zaurus",
+      "description": "撮った写真を恐竜に食べさせて遊ぶ、子供向けデジタルおもちゃ。",
+      "descriptionEn": "A digital toy for children: take a photo and feed it to a dinosaur.",
+      "icon": "assets/icons/hungry-dino.svg",
+      "storeUrl": "",
+      "privacy": [
+        {
+          "title": "取得する情報",
+          "titleEn": "Information collected",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。 カメラ写真・切り抜き画像・写真保存権限・外部送信の有無を確認。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section. Verify camera photos, cutouts, photo permissions and external transmission."
+        },
+        {
+          "title": "情報の利用目的",
+          "titleEn": "Use of information",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "データの保存方法",
+          "titleEn": "Data storage",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。 保存場所・期間・削除方法・バックアップ・同期を確認。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "外部サービスの利用",
+          "titleEn": "External services",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。 SDK名、送信情報、提供元のポリシーURLを確認。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "広告について",
+          "titleEn": "Advertising",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "アプリ内課金について",
+          "titleEn": "In-app purchases",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "第三者への情報提供",
+          "titleEn": "Disclosure to third parties",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "子供のプライバシーについて",
+          "titleEn": "Children’s privacy",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "プライバシーポリシーの変更",
+          "titleEn": "Changes to this policy",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        }
+      ],
+      "privacyConfirmed": false,
+      "effectiveDate": "",
+      "updatedDate": "",
+      "privacyUrl": "https://awa228.github.io/privacy-policy.html"
+    },
+    {
+      "id": "one-second-budget",
+      "name": "1秒家計簿",
+      "nameEn": "1-Second Budget",
+      "description": "毎日の収支を簡単に記録できる、シンプルな家計簿アプリ。",
+      "descriptionEn": "A simple budget app for recording everyday income and expenses.",
+      "icon": "assets/icons/one-second-budget.svg",
+      "storeUrl": "",
+      "privacy": [
+        {
+          "title": "取得する情報",
+          "titleEn": "Information collected",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。収支・カテゴリ・広告に関するデータを確認。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section.Verify income, expense, category and advertising data."
+        },
+        {
+          "title": "情報の利用目的",
+          "titleEn": "Use of information",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "データの保存方法",
+          "titleEn": "Data storage",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。 保存場所・期間・削除方法・バックアップ・同期を確認。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "外部サービスの利用",
+          "titleEn": "External services",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。 SDK名、送信情報、提供元のポリシーURLを確認。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "広告について",
+          "titleEn": "Advertising",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "アプリ内課金について",
+          "titleEn": "In-app purchases",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "第三者への情報提供",
+          "titleEn": "Disclosure to third parties",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "子供のプライバシーについて",
+          "titleEn": "Children’s privacy",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        },
+        {
+          "title": "プライバシーポリシーの変更",
+          "titleEn": "Changes to this policy",
+          "ja": "【公開前に確認】実装と利用サービスを確認し、この項目の内容を確定してください。",
+          "en": "[Confirm before publication] Verify the implementation and services used, then complete this section."
+        }
+      ],
+      "privacyConfirmed": false,
+      "effectiveDate": "",
+      "updatedDate": "2026-11-30",
+      "policyHtmlJa": "<h1>1秒家計簿 プライバシーポリシー</h1><p>mmLAB（以下「開発者」）は、iPhoneアプリ「1秒家計簿」（以下「本アプリ」）における情報の取り扱いを次のとおり定めます。</p>\n<h2>1. 収支記録と設定</h2><p>金額、収支の区分、対象日、カテゴリ、メモ、固定費・定期収入の設定と処理履歴は原則として利用者の端末内に保存されます。会員登録は不要です。開発者が独自サーバーへこれらの収支情報を送信・収集する機能はありません。収支情報やメモを広告リクエストへ含めることもありません。</p>\n<h2>2. バックアップ</h2><p>利用者の操作により、記録・カテゴリ・定期入力・処理履歴・アプリ設定をJSONファイルへ書き出せます。ファイルには収支情報が含まれ、独自の暗号化は施していません。保存先と共有先は利用者が選択します。iCloud Driveなどに保存したファイルは、そのサービスの規約と設定に従って取り扱われます。バックアップファイルを開発者へ自動送信することはありません。本アプリ独自のiCloud自動同期はありません。</p>\n<h2>3. 広告と外部サービス</h2><p>無料版ではGoogle AdMobおよびUser Messaging Platformを利用します。これらのSDKは、IPアドレスに基づくおおよその位置情報、端末やアプリに関連する識別子、広告表示・操作、利用状況、クラッシュ情報、パフォーマンス情報などを、広告の配信・測定、不正防止、サービスの改善等のために取り扱う場合があります。非パーソナライズ広告を指定していますが、この指定により広告サービスの情報収集がすべてなくなるわけではありません。</p><p>必要な場合は同意画面を表示します。利用者は、アプリの設定に表示される「広告のプライバシー設定」から選択を見直せます。収集・保存期間・第三者提供・削除等の詳細はGoogleのポリシーをご確認ください。</p><ul><li><a href=\"https://policies.google.com/privacy?hl=ja\">Googleのプライバシーポリシー</a></li><li><a href=\"https://developers.google.com/admob/ios/privacy/data-disclosure?hl=ja\">Google Mobile Ads SDKのデータに関する説明</a></li></ul><p>完全版では広告表示と広告リクエストを行いません。ただし、購入状態の判定はAppleのサービスを利用します。</p>\n<h2>4. アプリ内購入</h2><p>完全版の購入・復元・購入状態の確認にはAppleのStoreKitを利用します。決済情報はAppleが取り扱い、開発者がクレジットカード番号等を取得することはありません。購入状態はバックアップから復元せず、Appleの購入情報から確認します。</p><p><a href=\"https://www.apple.com/legal/privacy/jp/\">Appleのプライバシーポリシー</a></p>\n<h2>5. 保存期間と削除</h2><p>端末内の記録は、利用者が削除するかアプリを削除するまで保持されます。個別の記録は明細画面から削除できます。アプリを削除すると端末内のデータも削除されます。端末のバックアップや書き出したJSONファイルは、保存先で別途管理・削除してください。開発者は端末内のデータへアクセスできないため、利用者に代わって端末内の記録を削除・復元することはできません。外部サービスが保有するデータについては、各サービスの窓口と手続きに従ってください。</p>\n<h2>6. お問い合わせ</h2><p>本ポリシーに関するお問い合わせは、<a href=\"mailto:awa334@icloud.com?subject=1秒家計簿のお問い合わせ\">awa334@icloud.com</a>へご連絡ください。お問い合わせ時に提供されたメールアドレスと内容は、回答・不具合対応のために利用します。収支の詳細やバックアップの送付は原則として必要ありません。</p>\n<h2>7. 変更</h2><p>機能や利用サービスの変更に応じて本ポリシーを更新する場合があります。重要な変更はアプリまたは本ページでお知らせします。</p>",
+      "policyHtmlEn": "<h1>1-Second Budget Privacy Policy</h1><p>mmLAB (the “Developer”) sets out the following policy for the handling of information in the iPhone app “1-Second Budget” (the “App”).</p>\n<h2>1. Financial records and settings</h2><p>Amounts, income and expense types, dates, categories, notes, recurring expense and income settings, and processing history are generally stored on your device. No account is required. The App has no feature that sends or collects these financial records on the Developer’s own server. Financial records and notes are not included in advertising requests.</p>\n<h2>2. Backups</h2><p>You can export records, categories, recurring entries, processing history, and app settings to a JSON file. The file contains financial information and is not encrypted by the App. You choose where to save or share it. Files saved to services such as iCloud Drive are handled under those services’ terms and settings. Backup files are not automatically sent to the Developer. The App does not provide its own automatic iCloud synchronization.</p>\n<h2>3. Advertising and external services</h2><p>The free version uses Google AdMob and User Messaging Platform. These SDKs may process approximate location based on IP address, device and app identifiers, ad views and interactions, usage information, crash data, and performance information for ad delivery and measurement, fraud prevention, and service improvements. Non-personalized ads are requested, but this does not eliminate all information collection by the advertising services.</p><p>A consent screen is shown when required. You can review your choices through the advertising privacy settings shown in the App’s settings. See Google’s policies for details about collection, retention, third-party disclosures, and deletion.</p><ul><li><a href=\"https://policies.google.com/privacy?hl=en\">Google Privacy Policy</a></li><li><a href=\"https://developers.google.com/admob/ios/privacy/data-disclosure?hl=en\">Google Mobile Ads SDK data disclosures</a></li></ul><p>The full version does not display or request ads. Apple’s services are used to determine purchase status.</p>\n<h2>4. In-app purchases</h2><p>Apple StoreKit is used to purchase and restore the full version and verify purchase status. Apple handles payment information. The Developer does not receive credit card numbers or similar payment details. Purchase status is verified using Apple’s purchase information rather than restored from a backup.</p><p><a href=\"https://www.apple.com/legal/privacy/en-ww/\">Apple Privacy Policy</a></p>\n<h2>5. Retention and deletion</h2><p>Records on your device are kept until you delete them or remove the App. Individual records can be deleted from the transaction details screen. Removing the App also deletes its local data. Manage and delete device backups and exported JSON files separately at their storage locations. The Developer cannot access your local data and cannot delete or restore records on your behalf. For data held by external services, follow each service’s contact and procedural guidance.</p>\n<h2>6. Contact</h2><p>For questions about this policy, contact <a href=\"mailto:awa334@icloud.com?subject=%5B1-Second%20Budget%5D%20Support%20inquiry\">awa334@icloud.com</a>. The email address and information you provide are used to respond and address issues. Detailed financial records or backup files are generally not required.</p>\n<h2>7. Changes</h2><p>This policy may be updated as features or services change. Significant changes will be announced in the App or on this page.</p>\n"
+    }
+  ]
+}
