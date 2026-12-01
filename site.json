@@ -80,8 +80,8 @@
       "nameEn": "Pakupaku Zaurus",
       "description": "撮った写真を恐竜に食べさせて遊ぶ、子供向けデジタルおもちゃ。",
       "descriptionEn": "A digital toy for children: take a photo and feed it to a dinosaur.",
-      "icon": "assets/icons/hungry-dino.svg",
-      "storeUrl": "",
+      "icon": "assets/icons/hungry-dino.jpg",
+      "storeUrl": "https://apps.apple.com/jp/app/%E3%83%91%E3%82%AF%E3%83%91%E3%82%AF%E3%82%B6%E3%82%A6%E3%83%AB%E3%82%B9/id6840493708",
       "privacy": [
         {
           "title": "取得する情報",
