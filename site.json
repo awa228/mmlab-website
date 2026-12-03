@@ -149,8 +149,8 @@
       "nameEn": "1-Second Budget",
       "description": "毎日の収支を簡単に記録できる、シンプルな家計簿アプリ。",
       "descriptionEn": "A simple budget app for recording everyday income and expenses.",
-      "icon": "assets/icons/one-second-budget.svg",
-      "storeUrl": "",
+      "icon": "assets/icons/one-second-budget.jpg",
+      "storeUrl": "https://apps.apple.com/jp/app/1%E7%A7%92%E5%AE%B6%E8%A8%88%E7%B0%BF/id6841186409",
       "privacy": [
         {
           "title": "取得する情報",
